@@ -79,6 +79,20 @@ Examines how post-proof Git mutations (`--amend`, `rebase`, `cherry-pick`, and t
 
 ---
 
+### Security
+
+#### Passing Pester Is Not Enough: Eight Silent Bugs Caught by Offline AD and AD CS Verification
+
+Testing four PowerShell AD and AD CS escalation auditors, a PKCS #10 CSR validator, and a Python GPO snapshot evaluator offline against synthetic `corp.example.com` fixtures and real `.NET` ACL types uncovered eight defect sites across seven bug classes, three template blind spots, two CSR enforcement gaps, and one JSON schema collision, alongside Fidelity Mode re-verification across open remediation pull requests.
+
+- **Date:** December 9, 2026
+- **Reading Time:** 8 min read
+- [Read the post](posts/Security/ad-adcs-offline-audit-verification/POST.md)
+- [Web version](https://ketron.dev/blog/ad-adcs-offline-audit-verification)
+- [Companion white paper](https://github.com/Koality-Assured/koality-whitepapers/blob/main/papers/Security/ad-adcs-offline-audit-verification/PAPER.md)
+
+---
+
 ## Article Format
 
 Each catalog entry points to a standalone post at `POST.md`. Posts are organized by domain:
